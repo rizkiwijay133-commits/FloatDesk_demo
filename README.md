@@ -16,25 +16,25 @@ Screenshots & Features
 
 The main interface of FloatDesk, featuring a clean and simple layout.
 
-"Home Interface" (https://github.com/user-attachments/assets/3c06f6c2-72da-4e92-8ce5-fa2c47b18f45)
+https://github.com/user-attachments/assets/3c06f6c2-72da-4e92-8ce5-fa2c47b18f45
 
 02. Floating Sidebar
 
 Quickly access applications through the floating sidebar.
 
-"Floating Sidebar" (https://github.com/user-attachments/assets/e478d957-1af7-41e5-93c6-6ebea85b7721)
+https://github.com/user-attachments/assets/e478d957-1af7-41e5-93c6-6ebea85b7721
 
 03. Application Interface
 
 Explore the application interface and its available features.
 
-"Application Interface" (https://github.com/user-attachments/assets/c45ca596-ba55-4dd0-a1d9-ce09e6362cb0)
+https://github.com/user-attachments/assets/c45ca596-ba55-4dd0-a1d9-ce09e6362cb0
 
 04. Multitasking Experience
 
 A closer look at the FloatDesk multitasking experience.
 
-"Multitasking" (https://github.com/user-attachments/assets/1902f1b6-77d1-4d5f-ad2c-783523e529fb)
+https://github.com/user-attachments/assets/1902f1b6-77d1-4d5f-ad2c-783523e529fb
 
 ---
 
