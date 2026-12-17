@@ -1,6 +1,6 @@
 <div align="center">
 
-# FloatDesk 3.0
+# FloatDesk_demo
 
 **A sidebar launcher with floating windows for Android**
 
@@ -17,11 +17,12 @@
 
 ## Project Overview
 
-FloatDesk 3.0 is a native Android app written in Kotlin that combines a sidebar launcher with floating windows. It is designed to work without root access.
+FloatDesk_demo is a native Android app written in Kotlin that combines a sidebar launcher with floating windows. It is designed to work without root access.
 
 ## App Documentation
 
-Screenshots of the APK running on Android.
+Screenshots of the APK running on Android.<img width="1080" height="2340" alt="878912" src="https://github.com/user-attachments/assets/8882af30-a794-4dfe-bacd-9fa932d5c202" />
+
 
 <table>
   <tr>
@@ -30,9 +31,11 @@ Screenshots of the APK running on Android.
     <th width="33%">Screenshot 3</th>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/3c06f6c2-72da-4e92-8ce5-fa2c47b18f45" alt="FloatDesk 3.0 screenshot 1" width="100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/e478d957-1af7-41e5-93c6-6ebea85b7721" alt="FloatDesk 3.0 screenshot 2" width="100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/c45ca596-ba55-4dd0-a1d9-ce09e6362cb0" alt="FloatDesk 3.0 screenshot 3" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/3c06f6c2-72da-4e92-8ce5-fa2c47b18f45" alt="FloatDesk_demo screenshot 1" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/e478d957-1af7-41e5-93c6-6ebea85b7721" alt="FloatDesk_demo screenshot 2" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/c45ca596-ba55-4dd0-a1d9-ce09e6362cb0" alt="FloatDesk_demo screenshot 3" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/ca0798a6-5439-4982-992f-575db3e08ee2" alt="FloatDesk_demo 
+         screenshot 4" width="100%"></td> 
   </tr>
 </table>
 
@@ -50,6 +53,7 @@ Get the latest APK from the [**Releases page**](../../releases).
 2. Open it on your Android device.
 3. If prompted, allow installation from that source.
 4. Grant the permissions the app requests.
+
 
 ## Compatibility
 
