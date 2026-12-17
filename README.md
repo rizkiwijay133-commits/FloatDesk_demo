@@ -35,7 +35,7 @@ Screenshots of the APK running on Android.<img width="1080" height="2340" alt="8
     <td><img src="https://github.com/user-attachments/assets/e478d957-1af7-41e5-93c6-6ebea85b7721" alt="FloatDesk_demo screenshot 2" width="100%"></td>
     <td><img src="https://github.com/user-attachments/assets/c45ca596-ba55-4dd0-a1d9-ce09e6362cb0" alt="FloatDesk_demo screenshot 3" width="100%"></td>
     <td><img src="https://github.com/user-attachments/assets/ca0798a6-5439-4982-992f-575db3e08ee2" alt="FloatDesk_demo 
-         screenshot 4" width="100%"></td> 
+screenshot 4" width="100%"></td> 
   </tr>
 </table>
 
