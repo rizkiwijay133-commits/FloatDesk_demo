@@ -1,83 +1,71 @@
-FloatDesk 3.0
+<div align="center">
 
-A Floating Sidebar Experience for Android.
+# FloatDesk 3.0
 
-FloatDesk is an Android application designed to provide quick access to applications through a floating sidebar and a convenient multitasking interface.
+**A sidebar launcher with floating windows for Android**
 
----
+![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Language](https://img.shields.io/badge/Language-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Min SDK](https://img.shields.io/badge/Min%20SDK-26-blue?style=flat-square)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square)
 
-Overview
+[Overview](#project-overview) · [Screenshots](#app-documentation) · [Features](#features) · [Download](#download)
 
-FloatDesk brings a simple and practical floating interface to Android devices, allowing users to access applications without constantly returning to the home screen.
-
-Screenshots & Features
-
-01. Home Interface
-
-The main interface of FloatDesk, featuring a clean and simple layout.
-
-https://github.com/user-attachments/assets/3c06f6c2-72da-4e92-8ce5-fa2c47b18f45
-
-02. Floating Sidebar
-
-Quickly access applications through the floating sidebar.
-
-https://github.com/user-attachments/assets/e478d957-1af7-41e5-93c6-6ebea85b7721
-
-03. Application Interface
-
-Explore the application interface and its available features.
-
-https://github.com/user-attachments/assets/c45ca596-ba55-4dd0-a1d9-ce09e6362cb0
-
-04. Multitasking Experience
-
-A closer look at the FloatDesk multitasking experience.
-
-https://github.com/user-attachments/assets/1902f1b6-77d1-4d5f-ad2c-783523e529fb
+</div>
 
 ---
 
-Video Demonstration
+## Project Overview
 
-Watch FloatDesk in action:
+FloatDesk 3.0 is a native Android app written in Kotlin that combines a sidebar launcher with floating windows. It is designed to work without root access.
 
-https://streamable.com/mmscgj
+## App Documentation
 
----
+Screenshots of the APK running on Android.
 
-Features
+<table>
+  <tr>
+    <th width="33%">Screenshot 1</th>
+    <th width="33%">Screenshot 2</th>
+    <th width="33%">Screenshot 3</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/3c06f6c2-72da-4e92-8ce5-fa2c47b18f45" alt="FloatDesk 3.0 screenshot 1" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/e478d957-1af7-41e5-93c6-6ebea85b7721" alt="FloatDesk 3.0 screenshot 2" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/c45ca596-ba55-4dd0-a1d9-ce09e6362cb0" alt="FloatDesk 3.0 screenshot 3" width="100%"></td>
+  </tr>
+</table>
 
-- Floating sidebar interface
-- Quick application access
-- Floating application windows
-- Simple and clean user interface
-- Android multitasking experience
+## Features
 
-Download
+- **Sidebar launcher** for reaching apps from the side of the screen.
+- **Floating windows** for a multitasking-style workflow.
+- **No root required.**
 
-Download the latest APK from GitHub Releases.
+## Download
 
-"Download FloatDesk APK" (../../releases)
+Get the latest APK from the [**Releases page**](../../releases).
 
-Compatibility
+1. Download the `.apk` file from the latest release.
+2. Open it on your Android device.
+3. If prompted, allow installation from that source.
+4. Grant the permissions the app requests.
 
-- Platform: Android
-- Distribution: APK
-- Version: 3.0.0
+## Compatibility
 
-Project Status
+| Requirement | Details |
+| --- | --- |
+| Minimum Android version | Android 8.0 (API 26) |
+| Compile SDK | 35 |
+| Java | 17 |
+| Root access | Not required |
 
-FloatDesk is currently under development. Features and interface may change in future releases.
+Floating window behavior may vary between devices and manufacturer interfaces.
 
----
+## Project Status
 
-Developer
+FloatDesk 3.0 is **in development**. Bug reports and suggestions are welcome through [Issues](../../issues).
 
-FloatDesk Project
+## Credits
 
-Built for Android.
-
----
-
-Thank you for checking out FloatDesk!
+Developed by the FloatDesk project author and contributors. Builds are produced with GitHub Actions.
