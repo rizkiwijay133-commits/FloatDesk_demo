@@ -1,7 +1,6 @@
-
 FloatDesk 3.0
 
-An Android Floating Sidebar Application
+A Floating Sidebar Experience for Android.
 
 FloatDesk is an Android application designed to provide quick access to applications through a floating sidebar and a convenient multitasking interface.
 
@@ -9,19 +8,43 @@ FloatDesk is an Android application designed to provide quick access to applicat
 
 Overview
 
-FloatDesk brings a simple floating interface to Android devices, making application access easier without constantly returning to the home screen.
+FloatDesk brings a simple and practical floating interface to Android devices, allowing users to access applications without constantly returning to the home screen.
 
-Screenshots
+Screenshots & Features
 
-View the FloatDesk interface and application previews:
+01. Home Interface
 
-"View All Screenshots on Imgur" (https://imgur.com/a/H3E4vo2)
+The main interface of FloatDesk, featuring a clean and simple layout.
+
+"Home Interface" (https://github.com/user-attachments/assets/3c06f6c2-72da-4e92-8ce5-fa2c47b18f45)
+
+02. Floating Sidebar
+
+Quickly access applications through the floating sidebar.
+
+"Floating Sidebar" (https://github.com/user-attachments/assets/e478d957-1af7-41e5-93c6-6ebea85b7721)
+
+03. Application Interface
+
+Explore the application interface and its available features.
+
+"Application Interface" (https://github.com/user-attachments/assets/c45ca596-ba55-4dd0-a1d9-ce09e6362cb0)
+
+04. Multitasking Experience
+
+A closer look at the FloatDesk multitasking experience.
+
+"Multitasking" (https://github.com/user-attachments/assets/1902f1b6-77d1-4d5f-ad2c-783523e529fb)
+
+---
 
 Video Demonstration
 
 Watch FloatDesk in action:
 
-"▶ Watch FloatDesk Demo" (https://streamable.com/mmscgj)
+https://streamable.com/mmscgj
+
+---
 
 Features
 
@@ -33,7 +56,7 @@ Features
 
 Download
 
-Download the latest APK from the Releases section.
+Download the latest APK from GitHub Releases.
 
 "Download FloatDesk APK" (../../releases)
 
@@ -45,7 +68,7 @@ Compatibility
 
 Project Status
 
-This project is currently under development. Features and interface may change in future updates.
+FloatDesk is currently under development. Features and interface may change in future releases.
 
 ---
 
